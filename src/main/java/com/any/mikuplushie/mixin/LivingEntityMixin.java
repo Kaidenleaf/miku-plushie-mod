@@ -24,7 +24,7 @@ public abstract class LivingEntityMixin extends Entity implements Attackable {
     private void handlePickaxeBreakSound(ItemStack stack, CallbackInfo ci){
         if (stack.isIn(ModTagProvider.TETO_PICKAXE)) {
 //            if (!this.isSilent()) {
-                this.getWorld().playSound(
+                this.getEntityWorld().playSound(this,
                         this.getX(),
                         this.getY(),
                         this.getZ(),
@@ -32,7 +32,7 @@ public abstract class LivingEntityMixin extends Entity implements Attackable {
                         this.getSoundCategory(),
                         0.8F,
                         1F,
-                        false
+                        0
                     )
                 ;
 //            }
