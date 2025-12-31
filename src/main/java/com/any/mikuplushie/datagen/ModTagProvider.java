@@ -29,7 +29,7 @@ public class ModTagProvider extends FabricTagProvider.ItemTagProvider {
 
     @Override
     protected void configure(RegistryWrapper.WrapperLookup wrapperLookup) {
-        getOrCreateTagBuilder(BR_MIKU_ITEMS)
+        valueLookupBuilder(BR_MIKU_ITEMS)
             .add(ModItems.MIKU_PLUSH_BR)
             .add(ModItems.MIKU_PLUSH_BR_BA)
             .add(ModItems.MIKU_PLUSH_BIK)
@@ -89,10 +89,10 @@ public class ModTagProvider extends FabricTagProvider.ItemTagProvider {
             .add(ModItems.MIKU_PLUSH_MOCHIMOCHI)
             .add(ModItems.MIKU_PLUSH_MONITORING)
         ;
-        getOrCreateTagBuilder(AIKO_PLUSH)
+        valueLookupBuilder(AIKO_PLUSH)
             .add(ModItems.AIKO_PLUSH)
         ;
-        getOrCreateTagBuilder(TETO_PLUSH)
+        valueLookupBuilder(TETO_PLUSH)
             .add(ModItems.TETO_PLUSH)
             .add(ModItems.TETO_PLUSH_MESMERIZER)
             .add(ModItems.TETO_PLUSH_SHADOW)
@@ -104,7 +104,7 @@ public class ModTagProvider extends FabricTagProvider.ItemTagProvider {
             .add(ModItems.TETO_PLUSH_SOME_MORE_OF_THAT_SONG)
 //            .add(ModItems.TETO_PLUSH_LOBSTER)
         ;
-        getOrCreateTagBuilder(TETO_PICKAXE)
+        /*valueLookupBuilder(TETO_PICKAXE)
             .add(ModItems.TETO_PICKAXE)
             .add(ModItems.TETO_PICKAXE_MESMERIZER)
             .add(ModItems.TETO_PICKAXE_BIRDBRAIN)
@@ -113,18 +113,18 @@ public class ModTagProvider extends FabricTagProvider.ItemTagProvider {
             .add(ModItems.TETO_PICKAXE_LIAR_DANCER)
             .add(ModItems.TETO_PICKAXE_WHATCHACALLITSNAME)
             .add(ModItems.TETO_PICKAXE_SOME_MORE_OF_THAT_SONG)
-        ;
-        getOrCreateTagBuilder(AKITA_NERU_PLUSH)
+        ;*/
+        valueLookupBuilder(AKITA_NERU_PLUSH)
             .add(ModItems.AKITA_NERU_PLUSH)
             .add(ModItems.AKITA_NERU_PLUSH_TAILS)
         ;
-        getOrCreateTagBuilder(RIN_PLUSH)
+        valueLookupBuilder(RIN_PLUSH)
             .add(ModItems.RIN_PLUSH)
         ;
-        getOrCreateTagBuilder(LEN_PLUSH)
+        valueLookupBuilder(LEN_PLUSH)
             .add(ModItems.LEN_PLUSH)
         ;
-        getOrCreateTagBuilder(LUKA_PLUSH)
+        valueLookupBuilder(LUKA_PLUSH)
             .add(ModItems.LUKA_PLUSH)
         ;
     }
