@@ -2,6 +2,7 @@ package com.any.mikuplushie;
 
 import com.any.mikuplushie.item.MikuPlushieBlockItem;
 import com.any.mikuplushie.item.ModFoodComponents;
+import com.any.mikuplushie.item.PlushToolMaterial;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.item.Item;
@@ -139,9 +140,6 @@ public class ModItems {
     public static final Item TETO_PLUSH =
             register("teto_plush", s -> new MikuPlushieBlockItem(ModBlocks.TETO_PLUSH, s), new Item.Settings());
 
-    // public static final Item TETO_PICKAXE =
-    //        register("teto_pickaxe", s -> new PickaxeItem(PlushToolMaterial.PLUSH_TOOL_MATERIAL, s), new Item.Settings());
-
     public static final Item AKITA_NERU_PLUSH =
             register("akita_neru_plush", s -> new MikuPlushieBlockItem(ModBlocks.AKITA_NERU_PLUSH, s), new Item.Settings());
     public static final Item MIKU_PLUSH =
@@ -207,6 +205,43 @@ public class ModItems {
 
 
 */
+
+    // PICKAXES
+    public static final Item TETO_PICKAXE =
+            register("teto_pickaxe",
+                    Item::new,
+                    new Item.Settings().pickaxe(PlushToolMaterial.PLUS_TOOL_MATERIAL,4.0F, -2.8F));
+
+
+    public static final Item TETO_PICKAXE_MESMERIZER =
+            register("teto_pickaxe_mesmerizer",
+                    Item::new,
+                    new Item.Settings().pickaxe(PlushToolMaterial.PLUS_TOOL_MATERIAL,4.0F, -2.8F));
+
+    public static final Item TETO_PICKAXE_BIRDBRAIN =
+            register("teto_pickaxe_birdbrain",
+                    Item::new,
+                    new Item.Settings().pickaxe(PlushToolMaterial.PLUS_TOOL_MATERIAL,4.0F, -2.8F));
+
+    public static final Item TETO_PICKAXE_REGRET_ROCK =
+            register("teto_pickaxe_regret_rock",
+                    Item::new,
+                    new Item.Settings().pickaxe(PlushToolMaterial.PLUS_TOOL_MATERIAL,4.0F, -2.8F));
+
+    public static final Item TETO_PICKAXE_DONT_BELIEVE_IN_T =
+            register("teto_pickaxe_dont_believe_in_t",
+                    Item::new,
+                    new Item.Settings().pickaxe(PlushToolMaterial.PLUS_TOOL_MATERIAL,4.0F, -2.8F));
+
+    public static final Item TETO_PICKAXE_LIAR_DANCER =
+            register("teto_pickaxe_liar_dancer",
+                    Item::new,
+                    new Item.Settings().pickaxe(PlushToolMaterial.PLUS_TOOL_MATERIAL,4.0F, -2.8F));
+
+    public static final Item TETO_PICKAXE_SOME_MORE_OF_THAT_SONG =
+            register("teto_pickaxe_some_more_of_that_song",
+                    Item::new,
+                    new Item.Settings().pickaxe(PlushToolMaterial.PLUS_TOOL_MATERIAL,4.0F, -2.8F));
 
     public static <GenericItem extends Item> GenericItem register(String name, Function<Item.Settings, GenericItem> itemFactory, Item.Settings settings) {
         // Create the item key.
@@ -276,7 +311,6 @@ public class ModItems {
 			itemGroup.add(ModItems.MIKU_PLUSH_XMAS_TREE);
 			itemGroup.add(ModItems.AIKO_PLUSH);
 			itemGroup.add(ModItems.TETO_PLUSH);
-			//itemGroup.add(ModItems.TETO_PICKAXE);
 			itemGroup.add(ModItems.AKITA_NERU_PLUSH);
 			itemGroup.add(ModItems.MIKU_PLUSH);
 			itemGroup.add(ModItems.RIN_PLUSH);
@@ -286,22 +320,17 @@ public class ModItems {
 			itemGroup.add(ModItems.MIKU_PLUSH_V4);
 			itemGroup.add(ModItems.MIKU_PLUSH_MESMERIZER);
 			itemGroup.add(ModItems.TETO_PLUSH_MESMERIZER);
-			//itemGroup.add(ModItems.TETO_PICKAXE_MESMERIZER);
 			itemGroup.add(ModItems.MIKU_PLUSH_SONIC);
 			itemGroup.add(ModItems.TETO_PLUSH_SHADOW);
 			itemGroup.add(ModItems.AKITA_NERU_PLUSH_TAILS);
 			itemGroup.add(ModItems.TETO_PLUSH_BIRDBRAIN);
-			//itemGroup.add(ModItems.TETO_PICKAXE_BIRDBRAIN);
 			itemGroup.add(ModItems.MIKU_PLUSH_DIGITAL_STARS_2025);
 			itemGroup.add(ModItems.MIKU_PLUSH_ROTTEN_GIRL);
 			itemGroup.add(ModItems.TETO_PLUSH_REGRET_ROCK);
-			//itemGroup.add(ModItems.TETO_PICKAXE_REGRET_ROCK);
 			itemGroup.add(ModItems.MIKU_PLUSH_PSYCHO_MODE);
 			itemGroup.add(ModItems.MIKU_PLUSH_DONT_BELIEVE_IN_T);
 			itemGroup.add(ModItems.TETO_PLUSH_DONT_BELIEVE_IN_T);
-			//itemGroup.add(ModItems.TETO_PICKAXE_DONT_BELIEVE_IN_T);
 			itemGroup.add(ModItems.TETO_PLUSH_LIAR_DANCER);
-			//itemGroup.add(ModItems.TETO_PICKAXE_LIAR_DANCER);
 			itemGroup.add(ModItems.MIKU_PLUSH_STATIC);
 			itemGroup.add(ModItems.MIKU_PLUSH_MOCHIMOCHI);
 			itemGroup.add(ModItems.TETO_PLUSH_WHATCHACALLITSNAME);
@@ -310,8 +339,17 @@ public class ModItems {
 			itemGroup.add(ModItems.KONOHA_PLUSH);
 			itemGroup.add(ModItems.LUKA_PLUSH);
             itemGroup.add(ModItems.TETO_PLUSH_SOME_MORE_OF_THAT_SONG);
-            //itemGroup.add(ModItems.TETO_PICKAXE_SOME_MORE_OF_THAT_SONG);
 //            itemGroup.add(ModItems.TETO_PLUSH_LOBSTER);
+
+            //TETO PICXAKES
+            itemGroup.add(ModItems.TETO_PICKAXE);
+            itemGroup.add(ModItems.TETO_PICKAXE_MESMERIZER);
+            itemGroup.add(ModItems.TETO_PICKAXE_BIRDBRAIN);
+            itemGroup.add(ModItems.TETO_PICKAXE_REGRET_ROCK);
+            itemGroup.add(ModItems.TETO_PICKAXE_DONT_BELIEVE_IN_T);
+            itemGroup.add(ModItems.TETO_PICKAXE_LIAR_DANCER);
+            itemGroup.add(ModItems.TETO_PICKAXE_SOME_MORE_OF_THAT_SONG);
+
 		});
 	}
 }
