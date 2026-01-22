@@ -575,13 +575,20 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                             .criterion(hasItem(Items.LIGHT_GRAY_WOOL), conditionsFromItem(Items.LIGHT_GRAY_WOOL))
                             .offerTo(exporter);
 
-//                    createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE)
-//                            .pattern("121")
-//                            .input('1', Items.DIAMOND)
-//                            .input('2', ModBlocks.TETO_PLUSH)
-//                            .criterion(hasItem(ModBlocks.TETO_PLUSH), conditionsFromItem(ModBlocks.TETO_PLUSH))
-//                            .criterion(hasItem(Items.DIAMOND), conditionsFromItem(Items.DIAMOND))
-//                            .offerTo(exporter);
+                    createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE_MESMERIZER)
+                            .pattern("121")
+                            .input('1', Items.DIAMOND)
+                            .input('2', ModBlocks.TETO_PLUSH_MESMERIZER)
+                            .criterion(hasItem(ModBlocks.TETO_PLUSH_MESMERIZER), conditionsFromItem(ModBlocks.TETO_PLUSH_MESMERIZER))
+                            .offerTo(exporter);
+                    
+                    createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE)
+                            .pattern("121")
+                            .input('1', Items.DIAMOND)
+                            .input('2', ModBlocks.TETO_PLUSH)
+                            .criterion(hasItem(ModBlocks.TETO_PLUSH), conditionsFromItem(ModBlocks.TETO_PLUSH))
+                            .criterion(hasItem(Items.DIAMOND), conditionsFromItem(Items.DIAMOND))
+                            .offerTo(exporter);
 
                     createShapeless(RecipeCategory.DECORATIONS, ModBlocks.TETO_PLUSH_MESMERIZER)
                             .input(ModBlocks.TETO_PLUSH)
@@ -589,12 +596,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                             .criterion(hasItem(ModBlocks.TETO_PLUSH), conditionsFromItem(ModBlocks.TETO_PLUSH))
                             .offerTo(exporter);
 
-                    /*createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE_MESMERIZER)
-                            .pattern("121")
-                            .input('1', Items.DIAMOND)
-                            .input('2', ModBlocks.TETO_PLUSH_MESMERIZER)
-                            .criterion(hasItem(ModBlocks.TETO_PLUSH_MESMERIZER), conditionsFromItem(ModBlocks.TETO_PLUSH_MESMERIZER))
-                            .offerTo(exporter);*/
+                    
 
                     createShapeless(RecipeCategory.DECORATIONS, ModBlocks.TETO_PLUSH_SHADOW)
                             .input(ModBlocks.TETO_PLUSH)
@@ -610,12 +612,12 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                             .criterion(hasItem(ModBlocks.TETO_PLUSH), conditionsFromItem(ModBlocks.TETO_PLUSH))
                             .offerTo(exporter);
 
-                    /*createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE_BIRDBRAIN)
+                    createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE_BIRDBRAIN)
                             .pattern("121")
                             .input('1', Items.DIAMOND)
                             .input('2', ModBlocks.TETO_PLUSH_BIRDBRAIN)
                             .criterion(hasItem(ModBlocks.TETO_PLUSH_BIRDBRAIN), conditionsFromItem(ModBlocks.TETO_PLUSH_BIRDBRAIN))
-                            .offerTo(exporter);*/
+                            .offerTo(exporter);
 
                     createShapeless(RecipeCategory.DECORATIONS, ModBlocks.TETO_PLUSH_REGRET_ROCK)
                             .input(ModBlocks.TETO_PLUSH)
@@ -623,12 +625,12 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                             .criterion(hasItem(ModBlocks.TETO_PLUSH), conditionsFromItem(ModBlocks.TETO_PLUSH))
                             .offerTo(exporter);
 
-                    /*createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE_REGRET_ROCK)
+                    createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE_REGRET_ROCK)
                             .pattern("121")
                             .input('1', Items.DIAMOND)
                             .input('2', ModBlocks.TETO_PLUSH_REGRET_ROCK)
                             .criterion(hasItem(ModBlocks.TETO_PLUSH_REGRET_ROCK), conditionsFromItem(ModBlocks.TETO_PLUSH_REGRET_ROCK))
-                            .offerTo(exporter);*/
+                            .offerTo(exporter);
 
                     createShapeless(RecipeCategory.DECORATIONS, ModBlocks.TETO_PLUSH_DONT_BELIEVE_IN_T)
                             .input(ModBlocks.TETO_PLUSH)
@@ -637,12 +639,12 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                             .criterion(hasItem(ModBlocks.TETO_PLUSH), conditionsFromItem(ModBlocks.TETO_PLUSH))
                             .offerTo(exporter);
 
-                    /*createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE_DONT_BELIEVE_IN_T)
+                    createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE_DONT_BELIEVE_IN_T)
                             .pattern("121")
                             .input('1', Items.DIAMOND)
                             .input('2', ModBlocks.TETO_PLUSH_DONT_BELIEVE_IN_T)
                             .criterion(hasItem(ModBlocks.TETO_PLUSH_DONT_BELIEVE_IN_T), conditionsFromItem(ModBlocks.TETO_PLUSH_DONT_BELIEVE_IN_T))
-                            .offerTo(exporter);*/
+                            .offerTo(exporter);
 
                     createShapeless(RecipeCategory.DECORATIONS, ModBlocks.TETO_PLUSH_LIAR_DANCER)
                             .input(ModBlocks.TETO_PLUSH)
@@ -651,12 +653,12 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                             .criterion(hasItem(ModBlocks.TETO_PLUSH), conditionsFromItem(ModBlocks.TETO_PLUSH))
                             .offerTo(exporter);
 
-                    /*createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE_LIAR_DANCER)
+                    createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE_LIAR_DANCER)
                             .pattern("121")
                             .input('1', Items.DIAMOND)
                             .input('2', ModBlocks.TETO_PLUSH_LIAR_DANCER)
                             .criterion(hasItem(ModBlocks.TETO_PLUSH_LIAR_DANCER), conditionsFromItem(ModBlocks.TETO_PLUSH_LIAR_DANCER))
-                            .offerTo(exporter);*/
+                            .offerTo(exporter);
 
                     createShapeless(RecipeCategory.DECORATIONS, ModBlocks.TETO_PLUSH_WHATCHACALLITSNAME)
                             .input(ModBlocks.TETO_PLUSH)
@@ -679,12 +681,12 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                             .criterion(hasItem(ModBlocks.TETO_PLUSH), conditionsFromItem(ModBlocks.TETO_PLUSH))
                             .offerTo(exporter);
 
-                    /*createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE_SOME_MORE_OF_THAT_SONG)
+                    createShaped(RecipeCategory.TOOLS, ModItems.TETO_PICKAXE_SOME_MORE_OF_THAT_SONG)
                             .pattern("121")
                             .input('1', Items.DIAMOND)
                             .input('2', ModBlocks.TETO_PLUSH_SOME_MORE_OF_THAT_SONG)
                             .criterion(hasItem(ModBlocks.TETO_PLUSH_SOME_MORE_OF_THAT_SONG), conditionsFromItem(ModBlocks.TETO_PLUSH_SOME_MORE_OF_THAT_SONG))
-                            .offerTo(exporter);*/
+                            .offerTo(exporter);
                 }
             }
         };
